@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — Quick Bite N Sip</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">
+        <div class="nav-logo" id="navLogo">☕</div>
+        <span class="nav-title" id="navCafeName">Quick Bite N Sip</span>
+      </a>
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="menu.html">Menu</a>
+        <a class="nav-link" href="gallery.html">Gallery</a>
+        <a class="nav-link" href="about.html">About Us</a>
+        <a class="nav-link" href="reviews.html">Reviews</a>
+        <a class="nav-link active" href="contact.html">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>Visit &amp; Contact Us</h1>
+      <p>Drop by for a sip or message us directly on WhatsApp.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <h4>Café Location</h4>
+            <p id="contactAddress">Quick Bite N Sip (Tap map link for exact route)</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <h4>Phone &amp; WhatsApp</h4>
+            <p>+91 99215 54194</p>
+          </div>
+        </div>
+
+        <div class="contact-item" style="margin-bottom: 0;">
+          <div class="contact-icon">⏰</div>
+          <div>
+            <h4>Opening Hours</h4>
+            <p>Open Daily • 10:00 AM – 10:30 PM</p>
+          </div>
+        </div>
+
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px;">
+          <a class="btn btn-whatsapp" href="https://wa.me/919921554194?text=Hello%20Quick%20Bite%20N%20Sip!" target="_blank" rel="noopener">💬 WhatsApp Us</a>
+          <a class="btn btn-outline" href="tel:+919921554194">📞 Call Now</a>
+        </div>
+      </div>
+
+      <div class="map-box">
+        <div>
+          <div style="font-size: 2.6rem; margin-bottom: 10px;">🗺️</div>
+          <h3 class="serif-heading" style="font-size: 1.4rem; margin-bottom: 6px;">Find Us on Google Maps</h3>
+          <p style="font-size: 0.88rem; color: var(--muted); margin-bottom: 18px;">
+            Get turn-by-turn navigation, check live hours, or view photos on our official Google Maps listing.
+          </p>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 10px;">
+          <a class="btn btn-primary" href="https://maps.app.goo.gl/ALxnBr1KKoCLQdWt7" target="_blank" rel="noopener">📍 Open in Google Maps</a>
+          <a class="btn btn-outline" href="https://share.google/w8NGYyEspgF4igAh3" target="_blank" rel="noopener">⭐ Leave a Google Review</a>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div id="footerNote" style="margin-bottom: 6px;"></div>
+      <div>© 2026 Quick Bite N Sip • Built with ❤️ by Omkar Tolkar</div>
+    </footer>
+  </main>
+
+  <div class="floating-cart" id="floatingCart">
+    <div class="cart-summary" id="cartSummaryText">
+      0 Items • ₹0
+      <span>Ready to send on WhatsApp</span>
+    </div>
+    <button class="btn btn-whatsapp" style="padding: 8px 16px; font-size: 0.84rem;" onclick="sendWhatsAppOrder()">
+      Send on WhatsApp →
+    </button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

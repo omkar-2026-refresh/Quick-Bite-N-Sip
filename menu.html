@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu — Quick Bite N Sip</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">
+        <div class="nav-logo" id="navLogo">☕</div>
+        <span class="nav-title" id="navCafeName">Quick Bite N Sip</span>
+      </a>
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link active" href="menu.html">Menu</a>
+        <a class="nav-link" href="gallery.html">Gallery</a>
+        <a class="nav-link" href="about.html">About Us</a>
+        <a class="nav-link" href="reviews.html">Reviews</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>Our Live Menu</h1>
+      <p>Select items to build a quick WhatsApp order or browse at your table.</p>
+    </div>
+
+    <div class="menu-controls">
+      <div class="search-row">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="Search coffee, mojito, Maggie, snacks..." />
+        </div>
+        <button class="veg-toggle" id="vegBtn" type="button">🟢 Pure Veg</button>
+      </div>
+      <div class="categories" id="categoryTabs"></div>
+    </div>
+
+    <div id="menuContainer">
+      <div class="state-box">
+        <div class="spinner"></div>
+        <p>Fetching live menu from café...</p>
+      </div>
+    </div>
+
+    <footer>
+      <div id="footerNote" style="margin-bottom: 6px;"></div>
+      <div>© 2026 Quick Bite N Sip • Built with ❤️ by Omkar Tolkar</div>
+    </footer>
+  </main>
+
+  <div class="floating-cart" id="floatingCart">
+    <div class="cart-summary" id="cartSummaryText">
+      0 Items • ₹0
+      <span>Ready to send on WhatsApp</span>
+    </div>
+    <button class="btn btn-whatsapp" style="padding: 8px 16px; font-size: 0.84rem;" onclick="sendWhatsAppOrder()">
+      Send on WhatsApp →
+    </button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

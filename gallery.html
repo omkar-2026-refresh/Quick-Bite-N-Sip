@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — Quick Bite N Sip</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">
+        <div class="nav-logo" id="navLogo">☕</div>
+        <span class="nav-title" id="navCafeName">Quick Bite N Sip</span>
+      </a>
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="menu.html">Menu</a>
+        <a class="nav-link active" href="gallery.html">Gallery</a>
+        <a class="nav-link" href="about.html">About Us</a>
+        <a class="nav-link" href="reviews.html">Reviews</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>Café Gallery</h1>
+      <p>A glimpse of our signature sips, hot bites, and cozy café vibe.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-card">
+        <div class="gallery-thumb">🧊☕</div>
+        <div class="gallery-caption">
+          <h4>Signature Cold Coffee</h4>
+          <p>Rich, creamy &amp; chilled to perfection</p>
+        </div>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-thumb">🍹🌿</div>
+        <div class="gallery-caption">
+          <h4>Refreshing Mojitos</h4>
+          <p>Lemon Mint, Ocean Blue &amp; Passion Fruit</p>
+        </div>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-thumb">🍜🔥</div>
+        <div class="gallery-caption">
+          <h4>Hot Café Maggie</h4>
+          <p>Classic comfort bowl served piping hot</p>
+        </div>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-thumb">🥪🧀</div>
+        <div class="gallery-caption">
+          <h4>Grilled Sandwiches &amp; Bites</h4>
+          <p>Crispy golden bites for every craving</p>
+        </div>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-thumb">☕✨</div>
+        <div class="gallery-caption">
+          <h4>Hot Beverages</h4>
+          <p>Freshly brewed tea &amp; aromatic coffee</p>
+        </div>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-thumb">🏠💛</div>
+        <div class="gallery-caption">
+          <h4>Cozy Hangout Spot</h4>
+          <p>Warm ambiance at Quick Bite N Sip</p>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div id="footerNote" style="margin-bottom: 6px;"></div>
+      <div>© 2026 Quick Bite N Sip • Built with ❤️ by Omkar Tolkar</div>
+    </footer>
+  </main>
+
+  <div class="floating-cart" id="floatingCart">
+    <div class="cart-summary" id="cartSummaryText">
+      0 Items • ₹0
+      <span>Ready to send on WhatsApp</span>
+    </div>
+    <button class="btn btn-whatsapp" style="padding: 8px 16px; font-size: 0.84rem;" onclick="sendWhatsAppOrder()">
+      Send on WhatsApp →
+    </button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

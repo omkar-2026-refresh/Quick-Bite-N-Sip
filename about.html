@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — Quick Bite N Sip</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">
+        <div class="nav-logo" id="navLogo">☕</div>
+        <span class="nav-title" id="navCafeName">Quick Bite N Sip</span>
+      </a>
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="menu.html">Menu</a>
+        <a class="nav-link" href="gallery.html">Gallery</a>
+        <a class="nav-link active" href="about.html">About Us</a>
+        <a class="nav-link" href="reviews.html">Reviews</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>About Quick Bite N Sip</h1>
+      <p>Crafted for good conversations, great taste, and everyday cravings.</p>
+    </div>
+
+    <div class="about-card">
+      <h3>Our Story</h3>
+      <p>
+        At <strong>Quick Bite N Sip</strong>, we believe great food and refreshing drinks don't need to wait. Whether you're stopping by for an energizing morning coffee, cooling off with a zesty mojito, or sharing hot snacks with friends, every item on our menu is prepared fresh to order with quality ingredients and care.
+      </p>
+      <p>
+        We focus on hygienic preparation, honest pricing, and warm hospitality so every visit feels welcoming.
+      </p>
+
+      <h3 style="margin-top: 18px;">Café Highlights &amp; Amenities</h3>
+      <div class="amenities-list">
+        <span class="amenity-chip">🟢 100% Freshly Prepared</span>
+        <span class="amenity-chip">🥡 Dine-In &amp; Takeaway</span>
+        <span class="amenity-chip">📱 UPI &amp; Digital Payments</span>
+        <span class="amenity-chip">💬 WhatsApp Pre-Order</span>
+        <span class="amenity-chip">👨‍👩‍👧‍👦 Friends &amp; Family Friendly</span>
+      </div>
+
+      <div style="margin-top: 22px;">
+        <a class="btn btn-primary" href="menu.html">📖 Check Out Our Menu</a>
+      </div>
+    </div>
+
+    <footer>
+      <div id="footerNote" style="margin-bottom: 6px;"></div>
+      <div>© 2026 Quick Bite N Sip • Built with ❤️ by Omkar Tolkar</div>
+    </footer>
+  </main>
+
+  <div class="floating-cart" id="floatingCart">
+    <div class="cart-summary" id="cartSummaryText">
+      0 Items • ₹0
+      <span>Ready to send on WhatsApp</span>
+    </div>
+    <button class="btn btn-whatsapp" style="padding: 8px 16px; font-size: 0.84rem;" onclick="sendWhatsAppOrder()">
+      Send on WhatsApp →
+    </button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

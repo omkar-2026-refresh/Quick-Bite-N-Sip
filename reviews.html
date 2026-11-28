@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reviews — Quick Bite N Sip</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">
+        <div class="nav-logo" id="navLogo">☕</div>
+        <span class="nav-title" id="navCafeName">Quick Bite N Sip</span>
+      </a>
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="menu.html">Menu</a>
+        <a class="nav-link" href="gallery.html">Gallery</a>
+        <a class="nav-link" href="about.html">About Us</a>
+        <a class="nav-link active" href="reviews.html">Reviews</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>Customer Reviews</h1>
+      <p>See what our guests love about Quick Bite N Sip on Google.</p>
+    </div>
+
+    <div class="rating-banner">
+      <div>
+        <div class="rating-score">4.9 / 5.0</div>
+        <div class="stars">★★★★★</div>
+        <div style="font-size: 0.85rem; opacity: 0.9; margin-top: 4px;">Rated by our wonderful café guests on Google</div>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+        <a class="btn btn-whatsapp" href="https://share.google/w8NGYyEspgF4igAh3" target="_blank" rel="noopener">✍️ Write a Google Review</a>
+        <a class="btn btn-outline" href="https://maps.app.goo.gl/ALxnBr1KKoCLQdWt7" target="_blank" rel="noopener">🗺️ View on Google Maps</a>
+      </div>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-head">
+          <span class="reviewer-name">Google Customer</span>
+          <span class="review-badge">Google Review</span>
+        </div>
+        <div class="stars" style="font-size: 0.9rem; margin-bottom: 6px;">★★★★★</div>
+        <p class="review-text">"Fantastic taste and quick service! Their mojitos and cold coffee are super refreshing. Definitely visiting again."</p>
+      </div>
+      <div class="review-card">
+        <div class="review-head">
+          <span class="reviewer-name">Google Customer</span>
+          <span class="review-badge">Google Review</span>
+        </div>
+        <div class="stars" style="font-size: 0.9rem; margin-bottom: 6px;">★★★★★</div>
+        <p class="review-text">"Best spot for quick evening snacks. Neat, hygienic, and very polite staff."</p>
+      </div>
+      <div class="review-card">
+        <div class="review-head">
+          <span class="reviewer-name">Google Customer</span>
+          <span class="review-badge">Google Review</span>
+        </div>
+        <div class="stars" style="font-size: 0.9rem; margin-bottom: 6px;">★★★★★</div>
+        <p class="review-text">"Pocket-friendly menu with great quality. Loved the vibe and presentation of every drink."</p>
+      </div>
+      <div class="review-card">
+        <div class="review-head">
+          <span class="reviewer-name">Loved Your Visit?</span>
+          <span class="review-badge">Share Feedback</span>
+        </div>
+        <p class="review-text" style="margin-bottom: 12px;">Your review helps small local cafés grow! Tap below to rate us on Google.</p>
+        <a class="btn btn-primary" style="padding: 8px 14px; font-size: 0.82rem;" href="https://share.google/w8NGYyEspgF4igAh3" target="_blank" rel="noopener">⭐ Rate Us on Google</a>
+      </div>
+    </div>
+
+    <footer>
+      <div id="footerNote" style="margin-bottom: 6px;"></div>
+      <div>© 2026 Quick Bite N Sip • Built with ❤️ by Omkar Tolkar</div>
+    </footer>
+  </main>
+
+  <div class="floating-cart" id="floatingCart">
+    <div class="cart-summary" id="cartSummaryText">
+      0 Items • ₹0
+      <span>Ready to send on WhatsApp</span>
+    </div>
+    <button class="btn btn-whatsapp" style="padding: 8px 16px; font-size: 0.84rem;" onclick="sendWhatsAppOrder()">
+      Send on WhatsApp →
+    </button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
