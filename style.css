@@ -116,7 +116,7 @@ body {
 .container {
   max-width: 960px;
   margin: 0 auto;
-  padding: 24px 16px 96px;
+  padding: 24px 16px 72px;
 }
 
 .serif-heading {
@@ -493,43 +493,14 @@ body {
 
 .price { font-weight: 700; font-size: 1.05rem; color: var(--primary); }
 
-.qty-control {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
+.status-tag {
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
   background: var(--surface-soft);
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  padding: 3px 8px;
+  color: var(--muted);
 }
-
-.qty-btn {
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  border: none;
-  background: var(--primary);
-  color: #FFFFFF;
-  font-weight: 700;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 0.95rem;
-}
-
-.add-btn {
-  padding: 5px 13px;
-  border-radius: 999px;
-  border: 1px solid var(--primary);
-  background: var(--surface);
-  color: var(--primary);
-  font-family: inherit;
-  font-size: 0.8rem;
-  font-weight: 700;
-  cursor: pointer;
-}
-.add-btn:hover { background: var(--primary); color: #FFFFFF; }
 
 .sold-out-tag {
   font-size: 0.75rem;
@@ -708,30 +679,6 @@ body {
   justify-content: space-between;
   text-align: center;
 }
-
-/* Floating WhatsApp Order Bar */
-.floating-cart {
-  position: fixed;
-  bottom: 16px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: calc(100% - 32px);
-  max-width: 540px;
-  background: var(--primary);
-  color: #FFFFFF;
-  border-radius: 999px;
-  padding: 10px 14px 10px 20px;
-  display: none;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  box-shadow: 0 10px 28px rgba(62, 39, 35, 0.28);
-  z-index: 60;
-}
-
-.floating-cart.visible { display: flex; }
-.cart-summary { font-size: 0.88rem; font-weight: 600; }
-.cart-summary span { display: block; font-size: 0.76rem; opacity: 0.85; font-weight: 400; }
 
 /* Loader & Footer */
 .state-box { text-align: center; padding: 44px 16px; color: var(--muted); }
